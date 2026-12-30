@@ -1223,6 +1223,78 @@
       "costDelta": "Unknown: current pricing unavailable",
       "summaryEn": "No listed model can replace Azure's 1024×1024 image generation; the listed ID is suitable only for text tasks such as drafting image prompts. Select and test an active image-generation model before March 1, 2027.",
       "summaryJa": "カタログ内に Azure の 1024×1024 画像生成を代替できるモデルはなく、記載のモデルは画像生成用プロンプトの作成などのテキスト処理にのみ利用できます。2027年3月1日までに、提供中の画像生成モデルを選定し、動作を検証してください。"
+    },
+    "litellm:azure/high/1024-x-1536/gpt-image-1-mini": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-30T21:00:26.519Z",
+      "urgency": "MEDIUM",
+      "recommendedReplacement": "anthropic/claude-haiku-5.5",
+      "costDelta": "Not comparable: current pricing is unknown and the catalog lists text-token rates.",
+      "summaryEn": "The catalog has no image-generation replacement; the listed Claude model is suitable only for prompt drafting. Before March 1, 2027, validate an active Azure image model that supports high-quality 1024×1536 output.",
+      "summaryJa": "提示されたカタログに画像生成の代替モデルはなく、記載のClaudeモデルはプロンプト作成にのみ利用できます。2027年3月1日までに、高品質の1024×1536出力に対応する現行のAzure画像生成モデルを検証してください。"
+    },
+    "litellm:azure/high/1536-x-1024/gpt-image-1-mini": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-30T21:00:30.594Z",
+      "urgency": "MEDIUM",
+      "recommendedReplacement": "anthropic/claude-haiku-5.5",
+      "costDelta": "Not comparable: current image pricing is unknown",
+      "summaryEn": "The listed Claude model is a text-only fallback, not an image-generation replacement; none of the supplied options can generate images. Before March 1, 2027, verify an active Azure image-generation deployment that supports 1536×1024 output at high quality.",
+      "summaryJa": "記載のClaudeモデルはテキスト処理に限った代替候補であり、提示された候補に画像生成対応モデルはありません。2027年3月1日までに、高品質の1536×1024画像を出力できる稼働中のAzure画像生成デプロイを確認してください。"
+    },
+    "litellm:azure/low/1024-x-1024/gpt-image-1-mini": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-30T21:00:35.279Z",
+      "urgency": "MEDIUM",
+      "recommendedReplacement": "anthropic/claude-haiku-5.5",
+      "costDelta": "Not comparable: current pricing unknown",
+      "summaryEn": "The listed Claude model is a text-only fallback, not an image-generation replacement. No listed model can generate images; validate an active Azure image deployment for 1024×1024 low-quality output through LiteLLM before March 1, 2027.",
+      "summaryJa": "記載のClaudeモデルはテキスト処理用の代替候補であり、画像生成の代替にはなりません。候補一覧に画像生成モデルがないため、2027年3月1日までに、稼働中のAzure画像生成デプロイメントでLiteLLM経由の1024×1024・低品質出力を検証してください。"
+    },
+    "litellm:azure/low/1024-x-1536/gpt-image-1-mini": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-30T21:00:41.224Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "",
+      "costDelta": "Unknown; current pricing is unavailable.",
+      "summaryEn": "None of the listed models can replace this image-generation endpoint. Before March 1, 2027, verify a supported Azure image-generation deployment that supports 1024×1536 output at low quality and confirm its per-image pricing.",
+      "summaryJa": "一覧にあるモデルはいずれも、この画像生成エンドポイントの代替にはなりません。2027年3月1日までに、1024×1536の低品質設定に対応するAzureの画像生成デプロイと、画像1枚あたりの料金を確認してください。"
+    },
+    "litellm:azure/low/1536-x-1024/gpt-image-1-mini": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-30T21:00:45.075Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-haiku-5.5",
+      "costDelta": "Unknown; current image-generation pricing is unavailable.",
+      "summaryEn": "No model in the listed catalog replaces Azure image generation; Claude Haiku 5.5 is an option only for text prompt preparation. Validate a separate image-generation deployment that supports 1536×1024 before March 1, 2027.",
+      "summaryJa": "提示されたカタログに Azure の画像生成を代替できるモデルはなく、Claude Haiku 5.5 はテキストプロンプトの作成にのみ利用できます。2027年3月1日までに、1536×1024 に対応する別の画像生成デプロイメントの動作を確認してください。"
+    },
+    "litellm:azure/medium/1024-x-1024/gpt-image-1-mini": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-30T21:00:49.182Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-haiku-5.5",
+      "costDelta": "Not comparable; current pricing is unknown",
+      "summaryEn": "The listed Claude model is a text-only fallback, not a replacement for image generation; none of the supplied options generate images. Verify and test an Azure image-generation deployment through LiteLLM at 1024×1024 and medium quality before March 1, 2027.",
+      "summaryJa": "記載のClaudeモデルはテキスト処理に限った代替候補で、提示されたカタログには画像を生成できるモデルがありません。2027年3月1日までにAzureの画像生成デプロイメントを確保し、LiteLLM経由で1024×1024・中品質の画像を生成できることを確認してください。"
+    },
+    "litellm:azure/medium/1024-x-1536/gpt-image-1-mini": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-30T21:00:53.264Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-haiku-5.5",
+      "costDelta": "Not comparable: current image-generation pricing is unknown",
+      "summaryEn": "The listed Claude model is a text-only fallback, not an image-generation replacement; none of the catalog options can replace this Azure deployment. Before March 1, 2027, validate an active image-generation deployment that supports 1024 × 1536 output at medium quality.",
+      "summaryJa": "記載のClaudeモデルはテキスト処理に限った代替候補で、カタログ内にこのAzureデプロイを置き換えられる画像生成モデルはありません。2027年3月1日までに、1024 × 1536の中品質出力に対応する稼働中の画像生成デプロイを検証してください。"
+    },
+    "litellm:azure/medium/1536-x-1024/gpt-image-1-mini": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-30T21:00:57.041Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-haiku-5.5",
+      "costDelta": "Not comparable: current image pricing is unknown",
+      "summaryEn": "Claude Haiku 5.5 is a candidate for text-only steps, not a replacement for image generation. The listed catalog has no image-generation replacement; verify that a supported Azure deployment can generate 1536×1024 images at medium quality before March 1, 2027.",
+      "summaryJa": "Claude Haiku 5.5はテキスト処理に限った候補であり、画像生成の代替にはなりません。提示されたカタログに画像生成の代替モデルはないため、2027年3月1日までに、サポート対象のAzureデプロイメントで1536×1024の画像を中品質で生成できることを確認してください。"
     }
   }
 }

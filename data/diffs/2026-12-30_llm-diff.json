@@ -1,0 +1,67 @@
+{
+  "detectedAt": "2026-12-30T21:00:21.065Z",
+  "capturedDate": "2026-12-30",
+  "changeCount": 10,
+  "changes": [
+    {
+      "kind": "NEW_DEPRECATION",
+      "modelId": "anthropic/claude-sonnet-4.5",
+      "provider": "anthropic",
+      "detail": "Deprecation scheduled for 2027-03-30 (90d)."
+    },
+    {
+      "kind": "PRICE_INCREASE",
+      "modelId": "deepseek/deepseek-v4-pro",
+      "provider": "deepseek",
+      "detail": "Output price changed $1.5069 -> $1.7982 per 1M tokens."
+    },
+    {
+      "kind": "PRICE_INCREASE",
+      "modelId": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "deepseek",
+      "detail": "Input price changed $0.015 -> $0.15 per 1M tokens."
+    },
+    {
+      "kind": "PRICE_INCREASE",
+      "modelId": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "deepseek",
+      "detail": "Output price changed $0.06 -> $0.6 per 1M tokens."
+    },
+    {
+      "kind": "PRICE_INCREASE",
+      "modelId": "deepseek/deepseek-v4.1-flash-1214:batch",
+      "provider": "deepseek",
+      "detail": "Input price changed $0.038 -> $0.05 per 1M tokens."
+    },
+    {
+      "kind": "PRICE_INCREASE",
+      "modelId": "deepseek/deepseek-v4.1-flash-1214:batch",
+      "provider": "deepseek",
+      "detail": "Output price changed $0.135 -> $0.15 per 1M tokens."
+    },
+    {
+      "kind": "PRICE_DROP",
+      "modelId": "google/gemma-4-26b-a4b-it",
+      "provider": "google",
+      "detail": "Input price changed $0.0638 -> $0.0455 per 1M tokens."
+    },
+    {
+      "kind": "PRICE_INCREASE",
+      "modelId": "google/gemma-4-26b-a4b-it",
+      "provider": "google",
+      "detail": "Output price changed $0.1913 -> $0.221 per 1M tokens."
+    },
+    {
+      "kind": "PRICE_DROP",
+      "modelId": "google/gemma-4-31b-it",
+      "provider": "google",
+      "detail": "Input price changed $0.103 -> $0.087 per 1M tokens."
+    },
+    {
+      "kind": "PRICE_DROP",
+      "modelId": "google/gemma-4-31b-it",
+      "provider": "google",
+      "detail": "Output price changed $0.173 -> $0.146 per 1M tokens."
+    }
+  ]
+}
