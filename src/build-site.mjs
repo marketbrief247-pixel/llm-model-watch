@@ -365,6 +365,10 @@ ${rssItems}
     fs.writeFileSync(path.join(outDir, "robots.txt"), robotsTxt, "utf8");
     fs.writeFileSync(path.join(outDir, "sitemap.xml"), sitemapXml, "utf8");
   }
+  const extDataDir = path.join(rootDir, "vscode-extension", "data");
+  if (fs.existsSync(extDataDir)) {
+    fs.writeFileSync(path.join(extDataDir, "models-status.json"), statusText, "utf8");
+  }
 
   return {
     siteDir,
