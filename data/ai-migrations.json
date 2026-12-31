@@ -1295,6 +1295,78 @@
       "costDelta": "Not comparable: current image pricing is unknown",
       "summaryEn": "Claude Haiku 5.5 is a candidate for text-only steps, not a replacement for image generation. The listed catalog has no image-generation replacement; verify that a supported Azure deployment can generate 1536×1024 images at medium quality before March 1, 2027.",
       "summaryJa": "Claude Haiku 5.5はテキスト処理に限った候補であり、画像生成の代替にはなりません。提示されたカタログに画像生成の代替モデルはないため、2027年3月1日までに、サポート対象のAzureデプロイメントで1536×1024の画像を中品質で生成できることを確認してください。"
+    },
+    "litellm:azure/gpt-audio": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-31T21:00:20.231Z",
+      "urgency": "MEDIUM",
+      "recommendedReplacement": "anthropic/claude-sonnet-5.5",
+      "costDelta": "20% cheaper text input; same text output rate; audio processing extra",
+      "summaryEn": "The catalog lists no direct audio replacement; use Claude Sonnet 5.5 for the text stage, with separate speech-to-text and text-to-speech services as needed. Validate the end-to-end workflow before March 2, 2027.",
+      "summaryJa": "カタログには音声の直接の代替モデルがないため、テキスト処理には Claude Sonnet 5.5 を使用し、必要に応じて音声認識や音声合成を別サービスで補ってください。2027年3月2日の廃止前に、ワークフロー全体の動作を検証してください。"
+    },
+    "litellm:azure/gpt-audio-2025-08-28": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-31T21:00:24.354Z",
+      "urgency": "MEDIUM",
+      "recommendedReplacement": "anthropic/claude-sonnet-5.5",
+      "costDelta": "20% cheaper input; same output rate at listed prices",
+      "summaryEn": "Use Claude Sonnet 5.5 for text workloads before the March 2, 2027 deprecation. It is not a drop-in audio replacement; validate separate speech-to-text and text-to-speech services wherever audio is required.",
+      "summaryJa": "テキスト処理は、2027年3月2日の提供終了までに Claude Sonnet 5.5 へ移行してください。音声機能をそのまま置き換えることはできないため、音声入出力が必要な箇所では、別途、音声認識・音声合成サービスとの連携を検証してください。"
+    },
+    "litellm:azure/gpt-realtime": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-31T21:00:28.446Z",
+      "urgency": "MEDIUM",
+      "recommendedReplacement": "anthropic/claude-sonnet-5.5",
+      "costDelta": "50% lower input and 37.5% lower output token rates as listed; voice costs excluded",
+      "summaryEn": "Use Claude Sonnet 5.5 for text workloads only; the supplied catalog has no drop-in replacement for Azure's realtime audio API. If you rely on live voice, validate a separate voice pipeline or an active realtime audio model before March 2, 2027.",
+      "summaryJa": "Claude Sonnet 5.5はテキスト処理の移行先候補です。提示されたカタログにはAzureのリアルタイム音声APIをそのまま置き換えられるモデルがないため、リアルタイム音声が必要な場合は、2027年3月2日までに別の音声処理パイプラインか、提供中のリアルタイム音声モデルを検証してください。"
+    },
+    "litellm:azure/gpt-realtime-2025-08-28": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-31T21:00:32.399Z",
+      "urgency": "MEDIUM",
+      "recommendedReplacement": "anthropic/claude-sonnet-5.5",
+      "costDelta": "50% cheaper input, 37.5% cheaper output at listed token rates; excludes audio services",
+      "summaryEn": "No listed model is a drop-in replacement for Azure Realtime audio; Claude Sonnet 5.5 is an option for the text component only. If live voice is required, evaluate a supported realtime audio service and test end-to-end latency before March 2, 2027.",
+      "summaryJa": "候補一覧に Azure Realtime の音声機能をそのまま置き換えられるモデルはなく、Claude Sonnet 5.5 はテキスト処理部分のみの移行候補です。リアルタイム音声が必要な場合は、2027年3月2日までにサポート対象の音声サービスを選定し、エンドツーエンドの遅延を検証してください。"
+    },
+    "litellm:gemini-2.5-flash-image": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-31T21:00:36.045Z",
+      "urgency": "MEDIUM",
+      "recommendedReplacement": "anthropic/claude-haiku-5.5",
+      "costDelta": "Listed token rates: ~67% cheaper input, 80% cheaper output",
+      "summaryEn": "Use Claude Haiku 5.5 only for workflows that do not require image generation or editing. The supplied catalog has no drop-in replacement for those capabilities, so validate a separate image model before March 15, 2027.",
+      "summaryJa": "Claude Haiku 5.5 は、画像の生成・編集を必要としない処理に限って移行先として検討してください。提示されたカタログには画像生成・編集をそのまま置き換えられるモデルがないため、2027年3月15日までに別の画像モデルを検証してください。"
+    },
+    "litellm:gemini/gemini-2.5-flash-image": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-31T21:00:39.949Z",
+      "urgency": "MEDIUM",
+      "recommendedReplacement": "anthropic/claude-haiku-5.5",
+      "costDelta": "~67% cheaper input, ~80% cheaper text output at listed token rates",
+      "summaryEn": "Use Claude Haiku 5.5 only for workloads that don't need image output. No listed model replaces Gemini's image generation or editing; select and test an out-of-catalog alternative before March 15, 2027.",
+      "summaryJa": "Claude Haiku 5.5 は、画像出力が不要な処理に限って移行先にできます。画像生成・編集を代替できるモデルは提示された一覧にないため、2027年3月15日までに一覧外の候補を選定し、動作を検証してください。"
+    },
+    "openrouter:google/gemini-2.5-flash-image": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-31T21:00:43.003Z",
+      "urgency": "MEDIUM",
+      "recommendedReplacement": "anthropic/claude-haiku-5.5",
+      "costDelta": "~67% cheaper input and 80% cheaper output at listed token rates",
+      "summaryEn": "Use Haiku 5.5 only for text-output workloads; the supplied catalog has no direct replacement for image generation or editing. If you need image output, validate an image-capable model outside this catalog before March 15, 2027.",
+      "summaryJa": "Haiku 5.5 はテキスト出力の用途に限って利用でき、提示されたカタログには画像生成・編集の直接の代替モデルがありません。画像出力が必要な場合は、2027年3月15日までにカタログ外の画像出力対応モデルを検証してください。"
+    },
+    "litellm:vertex_ai/gemini-2.5-flash-image": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-31T21:00:46.316Z",
+      "urgency": "MEDIUM",
+      "recommendedReplacement": "anthropic/claude-haiku-5.5",
+      "costDelta": "~67% cheaper input, 80% cheaper text output at listed token rates",
+      "summaryEn": "Use Claude Haiku 5.5 for text output only; no listed model is a drop-in replacement for image generation or editing. If you need image output, validate a separate image-capable model and its pricing before March 15, 2027.",
+      "summaryJa": "Claude Haiku 5.5への移行はテキスト出力に限られ、候補一覧に画像生成・編集をそのまま引き継げるモデルはありません。画像出力が必要な場合は、2027年3月15日までに別の画像対応モデルの動作と料金を確認してください。"
     }
   }
 }
