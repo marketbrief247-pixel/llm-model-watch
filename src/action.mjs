@@ -131,7 +131,7 @@ export async function runAction(options = {}) {
         : "No hardcoded deprecated or expiring LLM model IDs detected.",
       "",
       "- **Full Live Tracker**: https://marketbrief247-pixel.github.io/llm-model-watch/",
-      "- **LLM Model Watch Pro ($15/mo — Slack/Discord Sunset & Pricing Alerts + License Key)**: https://buy.polar.sh/polar_cl_hiyYl2dHMwvxogZpW8ST7fxsvfcjI6dDbVj7g4Cr4b2",
+      "- **LLM Model Watch Pro ($15/mo — Slack/Discord Sunset & Pricing Alerts + License Key)**: https://buy.polar.sh/polar_cl_hiyYl2dHMwvxogZpW8ST7fxsvfcjI6dDbVj7g4Cr4b2?utm_source=github-action&utm_medium=ci-summary&utm_campaign=llm-model-watch",
       ""
     ].join("\n");
     fs.appendFileSync(githubSummary, summaryMd, "utf8");

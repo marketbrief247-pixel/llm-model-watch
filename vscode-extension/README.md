@@ -24,7 +24,7 @@ Catch hardcoded deprecated or soon-to-expire LLM model IDs (`OpenAI`, `Anthropic
 
 ## Pro Team Alerts & Governance ($15/mo)
 Track your team's pinned model IDs across Slack, Discord, and CI webhooks with automated silent pricing-shift alerts, Markdown audit exports, CI PR guard generation, and an instant Pro license key (`LMW-*`, 5 devices):
-- **[Upgrade to LLM Model Watch Pro ($15/mo)](https://buy.polar.sh/polar_cl_hiyYl2dHMwvxogZpW8ST7fxsvfcjI6dDbVj7g4Cr4b2)** (cancel anytime)
+- **[Upgrade to LLM Model Watch Pro ($15/mo)](https://buy.polar.sh/polar_cl_hiyYl2dHMwvxogZpW8ST7fxsvfcjI6dDbVj7g4Cr4b2?utm_source=ide-ext&utm_medium=store-readme&utm_campaign=llm-model-watch)** (cancel anytime)
 - **2-min private setup after checkout**: receive your `LMW-*` key immediately on Polar.sh, click **Enter License Key** in the dashboard (or run `LLM Model Watch Pro: Activate License Key`), then send your pinned model IDs + Slack/Discord webhook via [Private Email Setup](mailto:marketbrief247@gmail.com?subject=LLM%20Model%20Watch%20Pro%20Onboarding&body=Order%20ID%20or%20Email%3A%0APinned%20Model%20IDs%3A%0ASlack%2FDiscord%20Webhook%20URL%3A) (recommended — never post webhooks in public issues) or the optional [GitHub Onboarding Form](https://github.com/marketbrief247-pixel/llm-model-watch/issues/new?title=Pro+Model+Watch+Alert+Request), and automated alerts go live within 24h.
 
 ## License

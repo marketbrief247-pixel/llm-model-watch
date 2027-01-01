@@ -343,7 +343,7 @@ function activate(context) {
       if (hit.recommendedReplacement) {
         md.appendMarkdown(`- **Suggested Replacement**: \`${hit.recommendedReplacement}\`\n`);
       }
-      md.appendMarkdown(`\n[Open Dashboard](command:llmModelWatch.openDashboard) · [Live Tracker](https://marketbrief247-pixel.github.io/llm-model-watch/) · [Pro Team Alerts ($15/mo)](https://buy.polar.sh/polar_cl_hiyYl2dHMwvxogZpW8ST7fxsvfcjI6dDbVj7g4Cr4b2)`);
+      md.appendMarkdown(`\n[Open Dashboard](command:llmModelWatch.openDashboard) · [Live Tracker](https://marketbrief247-pixel.github.io/llm-model-watch/) · [Pro Team Alerts ($15/mo)](https://buy.polar.sh/polar_cl_hiyYl2dHMwvxogZpW8ST7fxsvfcjI6dDbVj7g4Cr4b2?utm_source=ide-ext&utm_medium=hover&utm_campaign=llm-model-watch)`);
       return new vscode.Hover(md);
     }
   });
