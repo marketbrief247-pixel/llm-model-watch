@@ -1367,6 +1367,78 @@
       "costDelta": "~67% cheaper input, 80% cheaper text output at listed token rates",
       "summaryEn": "Use Claude Haiku 5.5 for text output only; no listed model is a drop-in replacement for image generation or editing. If you need image output, validate a separate image-capable model and its pricing before March 15, 2027.",
       "summaryJa": "Claude Haiku 5.5への移行はテキスト出力に限られ、候補一覧に画像生成・編集をそのまま引き継げるモデルはありません。画像出力が必要な場合は、2027年3月15日までに別の画像対応モデルの動作と料金を確認してください。"
+    },
+    "litellm:vertex_ai/virtual-try-on-001": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2027-01-01T21:00:20.387Z",
+      "urgency": "MEDIUM",
+      "recommendedReplacement": "anthropic/claude-haiku-5.5",
+      "costDelta": "Not comparable; current pricing unknown",
+      "summaryEn": "No listed model replaces virtual try-on image generation; the listed Haiku model is suitable only for ancillary text tasks. Verify and test a dedicated virtual try-on service before March 15, 2027.",
+      "summaryJa": "候補一覧にはバーチャル試着画像を生成できる代替モデルがなく、記載のHaikuは補助的なテキスト処理にのみ適しています。2027年3月15日までに、バーチャル試着専用サービスを選定し、動作を検証してください。"
+    },
+    "litellm:azure/eu/gpt-5-codex": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2027-01-01T21:00:24.117Z",
+      "urgency": "MEDIUM",
+      "recommendedReplacement": "anthropic/claude-sonnet-5.5",
+      "costDelta": "~45% higher input, ~9% lower output",
+      "summaryEn": "Start testing Claude Sonnet 5.5 on representative Codex workloads now and plan to switch before March 17, 2027. Verify LiteLLM routing, tool-call compatibility, and EU data residency before moving production traffic off Azure.",
+      "summaryJa": "Claude Sonnet 5.5を代表的なCodexワークロードで検証し、2027年3月17日までに切り替えを完了できるよう計画してください。Azureから本番トラフィックを移行する前に、LiteLLMのルーティング、ツール呼び出しの互換性、EU域内でのデータ保管要件への適合を確認してください。"
+    },
+    "litellm:azure/gpt-5-codex": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2027-01-01T21:00:27.303Z",
+      "urgency": "MEDIUM",
+      "recommendedReplacement": "anthropic/claude-sonnet-5.5",
+      "costDelta": "60% higher input, same output price",
+      "summaryEn": "Test Claude Sonnet 5.5 on representative coding tasks and verify tool calling and streaming through LiteLLM before switching providers. Complete the migration before March 17, 2027.",
+      "summaryJa": "代表的なコーディングタスクで Claude Sonnet 5.5 を評価し、プロバイダー切り替え前に LiteLLM 経由のツール呼び出しとストリーミングを確認してください。2027年3月17日より前に移行を完了してください。"
+    },
+    "litellm:azure/us/gpt-5-codex": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2027-01-01T21:00:30.311Z",
+      "urgency": "MEDIUM",
+      "recommendedReplacement": "anthropic/claude-sonnet-5.5",
+      "costDelta": "~45% higher input, ~9% lower output",
+      "summaryEn": "Start a pilot with Claude Sonnet 5.5 ahead of the March 17, 2027 deprecation. Validate coding quality and LiteLLM tool-call behavior before switching production traffic to Anthropic.",
+      "summaryJa": "2027年3月17日の廃止に向けて、Claude Sonnet 5.5の試験導入を開始してください。本番トラフィックをAnthropicへ切り替える前に、コーディング品質とLiteLLM経由のツール呼び出しの挙動を検証してください。"
+    },
+    "litellm:eu.twelvelabs.pegasus-1-2-v1:0": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2027-01-01T21:00:34.572Z",
+      "urgency": "MEDIUM",
+      "recommendedReplacement": "anthropic/claude-sonnet-5.5",
+      "costDelta": "~33% higher output ($10 vs $7.50 per 1M tokens); current input price unknown",
+      "summaryEn": "Pegasus is scheduled for deprecation on March 22, 2027; use Sonnet 5.5 for transcript-based workflows after validating quality and EU routing. No direct video replacement is confirmed in the listed catalog, so evaluate a separate video-capable model if you rely on visual analysis.",
+      "summaryJa": "Pegasusは2027年3月22日に廃止予定です。文字起こしを使う処理は、品質とEU内のルーティングを確認したうえでSonnet 5.5へ移行し、映像そのものの解析が必要な場合は、一覧に直接の代替が確認できないため、別途動画対応モデルを評価してください。"
+    },
+    "litellm:global.twelvelabs.pegasus-1-2-v1:0": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2027-01-01T21:00:37.948Z",
+      "urgency": "MEDIUM",
+      "recommendedReplacement": "anthropic/claude-sonnet-5.5",
+      "costDelta": "~33% higher output per token ($10 vs $7.50 per 1M); input delta unknown",
+      "summaryEn": "Pegasus retires on 2027-03-22, and the catalog lists no confirmed drop-in replacement for native video. If your pipeline can extract frames and transcripts, pilot Sonnet 5.5 and validate video understanding quality and Bedrock/LiteLLM availability before cutover.",
+      "summaryJa": "Pegasusは2027年3月22日に提供終了予定です。カタログ内に動画を直接入力できる代替モデルは確認できないため、フレームと文字起こしを抽出できる場合はSonnet 5.5を試し、切り替え前に動画理解の品質とBedrock／LiteLLM経由での利用可否を確認してください。"
+    },
+    "litellm:twelvelabs.pegasus-1-2-v1:0": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2027-01-01T21:00:41.176Z",
+      "urgency": "MEDIUM",
+      "recommendedReplacement": "anthropic/claude-sonnet-5.5",
+      "costDelta": "~33% higher output cost ($10 vs. $7.50 per 1M tokens); current input rate unknown",
+      "summaryEn": "Pilot Sonnet 5.5 on transcripts and sampled frames before the March 22, 2027 deprecation. The catalog does not establish native video support, so treat this as a pipeline migration rather than a drop-in model swap and verify quality on representative clips.",
+      "summaryJa": "2027年3月22日の廃止前に、文字起こしと抽出したフレームを使って Sonnet 5.5 を試験導入してください。カタログでは動画の直接入力に対応しているか確認できないため、モデルIDの変更だけで済むとは考えず、処理フローを見直して代表的な動画で品質を検証してください。"
+    },
+    "litellm:us.twelvelabs.pegasus-1-2-v1:0": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2027-01-01T21:00:44.607Z",
+      "urgency": "MEDIUM",
+      "recommendedReplacement": "anthropic/claude-sonnet-5.5",
+      "costDelta": "~33% higher output cost ($10 vs. $7.50 per 1M tokens); current input price unknown",
+      "summaryEn": "Evaluate Sonnet 5.5 on transcripts or extracted frames before the March 22, 2027 retirement. No listed option is confirmed as a drop-in replacement for Pegasus’s native video input, so verify quality and Bedrock/LiteLLM availability before switching.",
+      "summaryJa": "2027年3月22日の提供終了までに、文字起こしや抽出フレームを使ってSonnet 5.5を評価してください。Pegasusの動画直接入力をそのまま置き換えられる候補は一覧では確認できないため、切り替え前に出力品質とBedrock／LiteLLMでの利用可否を確認してください。"
     }
   }
 }
