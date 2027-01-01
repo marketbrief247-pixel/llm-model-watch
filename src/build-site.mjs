@@ -25,6 +25,23 @@ function formatCountdownBadge(daysUntil) {
 }
 
 /**
+ * Generate a unique, deterministic feed entry ID so multi-field price changes
+ * for the same model on the same day never collide in RSS/JSON Feed readers.
+ */
+function buildFeedEntryId(prefix, detail, seenIds) {
+  const fieldMatch = String(detail || "").trim().match(/^(Input|Output)\s+price\b/i);
+  const preferred = fieldMatch ? `${prefix}-${fieldMatch[1].toLowerCase()}` : prefix;
+  let candidate = preferred;
+  let seq = 2;
+  while (seenIds.has(candidate)) {
+    candidate = `${preferred}-${seq}`;
+    seq += 1;
+  }
+  seenIds.add(candidate);
+  return { id: candidate, fieldLabel: fieldMatch ? fieldMatch[1] : null };
+}
+
+/**
  * Build static dashboard HTML, RSS, JSON Feed, machine-readable models-status.json, and SEO files.
  */
 export function buildSite(options = {}) {
@@ -288,24 +305,32 @@ export function buildSite(options = {}) {
     })
   };
 
+  const seenFeedIds = new Set();
   const feedEntries =
     diffs.length > 0
       ? diffs.flatMap((d) =>
-          (d.changes || []).slice(0, 15).map((c) => ({
-            id: `${d.capturedDate}-${c.kind}-${c.modelId}`,
-            title: `[${c.kind}] ${c.modelId}`,
-            url: `${siteUrl}/#diff-${d.capturedDate}`,
-            summary: c.detail,
-            date: d.detectedAt
-          }))
+          (d.changes || []).slice(0, 15).map((c) => {
+            const { id, fieldLabel } = buildFeedEntryId(`${d.capturedDate}-${c.kind}-${c.modelId}`, c.detail, seenFeedIds);
+            return {
+              id,
+              title: `[${c.kind}] ${c.modelId}${fieldLabel ? ` (${fieldLabel})` : ""}`,
+              url: `${siteUrl}/#diff-${d.capturedDate}`,
+              summary: c.detail,
+              date: d.detectedAt
+            };
+          })
         )
-      : urgentDeps.slice(0, 15).map((d) => ({
-          id: `${d.key}-${d.deprecationDate}`,
-          title: `[SUNSET ${d.deprecationDate}] ${d.modelId}`,
-          url: `${siteUrl}/`,
-          summary: cache.items?.[d.key]?.summaryEn || `Deprecation scheduled on ${d.deprecationDate} (${d.daysUntil}d).`,
-          date: generatedAt
-        }));
+      : urgentDeps.slice(0, 15).map((d) => {
+          const summary = cache.items?.[d.key]?.summaryEn || `Deprecation scheduled on ${d.deprecationDate} (${d.daysUntil}d).`;
+          const { id } = buildFeedEntryId(`${d.key}-${d.deprecationDate}`, summary, seenFeedIds);
+          return {
+            id,
+            title: `[SUNSET ${d.deprecationDate}] ${d.modelId}`,
+            url: `${siteUrl}/`,
+            summary,
+            date: generatedAt
+          };
+        });
 
   const rssItems = feedEntries
     .map(

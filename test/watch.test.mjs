@@ -145,6 +145,18 @@ describe("LLM Model Watch", () => {
               modelId: "openai/legacy-chat-01",
               provider: "openai",
               detail: "Deprecation scheduled for 2027-01-10 (26d)."
+            },
+            {
+              kind: "PRICE_INCREASE",
+              modelId: "deepseek/deepseek-v4.1-flash",
+              provider: "deepseek",
+              detail: "Input price changed $0.05 -> $0.13 per 1M tokens."
+            },
+            {
+              kind: "PRICE_INCREASE",
+              modelId: "deepseek/deepseek-v4.1-flash",
+              provider: "deepseek",
+              detail: "Output price changed $0.24 -> $0.59 per 1M tokens."
             }
           ]
         }),
@@ -165,6 +177,10 @@ describe("LLM Model Watch", () => {
       assert.match(html, /id="copyRssBtn"/);
       assert.match(rss, /#diff-2026-12-15/);
       assert.match(feed.items[0].url, /#diff-2026-12-15/);
+      assert.equal(feed.items.length, 3);
+      assert.equal(new Set(feed.items.map((i) => i.id)).size, 3);
+      assert.match(rss, /PRICE_INCREASE-deepseek\/deepseek-v4\.1-flash-input/);
+      assert.match(rss, /PRICE_INCREASE-deepseek\/deepseek-v4\.1-flash-output/);
       assert.equal(statusJson.deprecations[0].recommendedReplacement, "openai/gpt-6.2-sol");
 
       const scanTarget = path.join(tmp, "app");
